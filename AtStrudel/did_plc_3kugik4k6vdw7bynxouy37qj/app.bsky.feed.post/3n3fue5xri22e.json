@@ -1,0 +1,63 @@
+{
+  "did": "did:plc:3kugik4k6vdw7bynxouy37qj",
+  "time_us": 1795908705536468,
+  "cursor": 28726307439,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n3fuea2f4p22",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n3fue5xri22e",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-11-28T23:31:42.23Z",
+      "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+          "description": "YouTube video by Radio Dulu",
+          "thumb": {
+            "$type": "blob",
+            "mimeType": "image/jpeg",
+            "ref": {
+              "$link": "bafkreif7blyfxood6ffnxmiaeskb4yf32hxq3sfkfn4mj4whxy77busmxq"
+            },
+            "size": 110370
+          },
+          "title": "Past the Curtain [strudel + hydra track]",
+          "uri": "https://www.youtube.com/watch?v=rLtuZe_soYg"
+        }
+      },
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "EDM"
+            }
+          ],
+          "index": {
+            "byteEnd": 4,
+            "byteStart": 0
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=rLtuZe_soYg"
+            }
+          ],
+          "index": {
+            "byteEnd": 55,
+            "byteStart": 24
+          }
+        }
+      ],
+      "langs": [
+        "es"
+      ],
+      "text": "#EDM in strudel + hydra\nwww.youtube.com/watch?v=rLtu..."
+    },
+    "cid": "bafyreianqcny4x5iohm6mtbcycmfgg62bhi6qdid55hmpv7o32ssrbh4hu"
+  }
+}
