@@ -1,0 +1,53 @@
+{
+  "did": "did:plc:mrq5j2x2vsmkhmu6r76j2c4a",
+  "time_us": 1797569443878078,
+  "cursor": 29948679852,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n4w7247ccv2h",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n4w6zymasc26",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-18T04:50:39.669Z",
+      "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+          "description": "Strudel is a music live coding environment for the browser, porting the TidalCycles pattern language to JavaScript.",
+          "title": "Strudel REPL",
+          "uri": "https://strudel.cc/"
+        }
+      },
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://strudel.cc/"
+            }
+          ],
+          "index": {
+            "byteEnd": 198,
+            "byteStart": 188
+          }
+        }
+      ],
+      "langs": [
+        "en"
+      ],
+      "reply": {
+        "parent": {
+          "cid": "bafyreie7dk2tda6ho7lozhbhobchj73l6znvudvuuc3bhhgywm2i3haw7u",
+          "uri": "at://did:plc:mrq5j2x2vsmkhmu6r76j2c4a/app.bsky.feed.post/3n4w6ubcbuc26"
+        },
+        "root": {
+          "cid": "bafyreihgvdbrr7ammmw7hrn3z42fuwx3us7wg47542nonsdp43cg6rq5ja",
+          "uri": "at://did:plc:7sm3igduyc54r2gibuasanr2/app.bsky.feed.post/3n4vvg67p222l"
+        }
+      },
+      "text": "alternatively, there's Sonic Pi and Strudel if he'd like to learn live coding music that helps build a good understanding of programming as well but this is definitely way more advanced \n\nstrudel.cc"
+    },
+    "cid": "bafyreidattbhgxmvews3l3srdz2wknvilklxl5lw5nn2ezw7luxuaauavy"
+  }
+}
