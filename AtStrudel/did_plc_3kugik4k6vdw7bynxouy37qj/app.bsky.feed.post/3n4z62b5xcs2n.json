@@ -1,0 +1,67 @@
+{
+  "did": "did:plc:3kugik4k6vdw7bynxouy37qj",
+  "time_us": 1797671455076968,
+  "cursor": 30013144240,
+  "kind": "commit",
+  "commit": {
+    "rev": "3n4z62bnryr2z",
+    "operation": "create",
+    "collection": "app.bsky.feed.post",
+    "rkey": "3n4z62b5xcs2n",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-19T09:10:54.11Z",
+      "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+          "description": "YouTube video by Radio Dulu",
+          "title": "Castles in Spain [eurotrance accidental track made with strudel.cc, visuals with hydra]",
+          "uri": "https://www.youtube.com/watch?v=rbn038LmL3k"
+        }
+      },
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "strudel"
+            }
+          ],
+          "index": {
+            "byteEnd": 233,
+            "byteStart": 225
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "hydra"
+            }
+          ],
+          "index": {
+            "byteEnd": 240,
+            "byteStart": 234
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=rbn038LmL3k"
+            }
+          ],
+          "index": {
+            "byteEnd": 272,
+            "byteStart": 241
+          }
+        }
+      ],
+      "langs": [
+        "es"
+      ],
+      "text": "I was trying to arrange the Spanish anthem for an EDM track. \nChanged B to Bb in part 1, and E to Eb in part 2\nRemoved the lead to try a specific part\nBut the result was a nice chord progression that was beautiful on its own #strudel #hydra\nwww.youtube.com/watch?v=rbn0..."
+    },
+    "cid": "bafyreidehgqhkz3d4ghiql55gxljybtc5p6xakcpbzndr5dwpd6h3k6h2e"
+  }
+}
